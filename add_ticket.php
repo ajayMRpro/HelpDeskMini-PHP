@@ -31,7 +31,7 @@ $conn = getConnection();
     </div>
 
     <div class="main-content">
-        <header class="page-header">
+        <header class="page-header" style="background: #85a4daff; border-radius: 10px; padding: 20px 24px;">
             <div>
                 <h1>Create a New Support Request</h1>
                 <p class="subtitle">Tell us what happened and we'll help — the more detail, the better.</p>

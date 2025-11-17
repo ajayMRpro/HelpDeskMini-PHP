@@ -132,7 +132,7 @@ body {
 }
 
 .subtitle {
-    color: var(--gray);
+    color: var(--dark);
     font-size: 1rem;
 }
 

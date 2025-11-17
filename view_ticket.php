@@ -99,7 +99,7 @@ while ($row = mysqli_fetch_assoc($result)) {
     </div>
 
     <div class="main-content">
-        <header class="page-header">
+        <header class="page-header" style="background: #85a4daff; border-radius: 10px; padding: 20px 24px;">
             <div>
                 <h1>Ticket #<?php echo $id; ?></h1>
                 <p class="subtitle"><?php echo htmlspecialchars($ticket['title']); ?></p>

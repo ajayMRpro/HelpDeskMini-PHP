@@ -43,7 +43,7 @@ $conn = getConnection();
     </div>
 
     <div class="main-content">
-        <header class="page-header">
+        <header class="page-header" style="background: #85a4daff; border-radius: 10px; padding: 20px 24px;">
             <div>
                 <h1>Hello — your Ticket Dashboard</h1>
                 <p class="subtitle">A friendly overview of recent requests. Click any ticket to see details or create a new one.</p>

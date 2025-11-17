@@ -298,7 +298,7 @@ $employees = mysqli_fetch_all($employees_result, MYSQLI_ASSOC);
     </div>
 
     <div class="main-content">
-        <div class="admin-header">
+        <div class="admin-header" style="background: #85a4daff; border-radius: 10px; padding: 20px 24px;">
             <div>
                 <h1>Admin Dashboard</h1>
                 <p class="subtitle">Manage and resolve support tickets</p>
